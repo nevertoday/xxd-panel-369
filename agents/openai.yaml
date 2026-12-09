@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 369"
+  short_description: "偏移描边抠像：抠出照片主体夸张神态、嫁接异质道具，用粗笔干擦偏移描边浮在浅色底上"
+  default_prompt: "Use $xxd-panel-369 to turn my photo into Offset-Outline Photo Cut-out artwork."

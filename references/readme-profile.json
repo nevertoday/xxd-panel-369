@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 369｜Offset-Outline Photo Cut-out: keeps the photograph and turns the design side into a photo cut-out collage on a pale tinted flat field. It keeps the subject's real photographic texture, exaggerates its expression and gesture, and grafts on one incongruous prop for humour. A rough dry-brush stroke traces behind the contour so the centred cut-out lifts off like a sticker, clear of all edges, with empty areas unadorned. Hues follow the photo, pairing the bright pale ground with one saturated colour for heavy rounded solid lettering: a bottom title naming a concrete object or action over the subject's lower edge, and two small top-left inner-voice lines diagonally balancing the outline. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-369 or asks for a playful photo cut-out collage, dry-brush offset outline or humorous prop graft from a photo.",
+  "short_description": "偏移描边抠像：抠出照片主体夸张神态、嫁接异质道具，用粗笔干擦偏移描边浮在浅色底上",
+  "zh-CN": {
+    "name": "偏移描边抠像",
+    "tagline": "把照片主体抠出夸张动作、嫁接异质道具，用干擦偏移描边贴成浅底拼贴。",
+    "look": "上半保留原照片的真实摄影面貌；下半则提炼出照片里的主体，用精准摄影抠像留住真实质感，再夸张它的表情与动作，并嫁接一件异质道具制造幽默。真实抠像贴在硬边平涂的浅淡有色底场上，身后一道粗犷的干擦笔触沿轮廓略微外扩，让主体像贴纸一样浮起；色相随照片本身变化，始终保持高明度、柔和纯度的浅底，再以一种高饱和实色为文字点缀，透出俏皮元气的感受。画面以中轴对称安排，主体居中且四边不贴边，空白底场不添任何装饰；底部压着一条横跨主体下沿的粗大标题，左上角配两行小字写出主体的心声，与另一侧的外扩描边形成对角配重。文字为粗圆、单色的实心字，像杂志刊头上的字，标题只取照片里的具体物件或动作，不写感悟。",
+    "traits": [
+      "真实质感摄影抠像",
+      "夸张动作与异质道具",
+      "干擦粗笔偏移描边",
+      "高明度浅淡有色底场",
+      "粗圆实心刊头大字"
+    ],
+    "good": [
+      "神态鲜活、正在做动作的人或动物：大笑举花的人、戴耳机跳舞的人、打哈欠的猫、啃零食的仓鼠",
+      "轮廓清楚、色彩鲜明的单个物件或交通工具：一支冰淇淋、一辆小车、一双雨鞋、一杯奶昔",
+      "背景杂乱但主体明确的日常照片，抠出后背景会换成干净的浅色底场"
+    ],
+    "poor": [
+      "没有明确单一主体的全景风景、大场面合影或密集街道",
+      "需要严肃庄重或安静克制氛围的照片，夸张表情和嫁接幽默道具会破坏气质",
+      "想保留原背景、在空底场加贴纸涂鸦装饰、写抒情感悟标题，或把主体重画成插画的需求"
+    ]
+  },
+  "en": {
+    "name": "Offset-Outline Photo Cut-out",
+    "tagline": "Cuts out your subject with an exaggerated pose and a surprise prop, lifted by a dry-brush offset outline.",
+    "look": "The upper half keeps the photograph in its true photographic look, while the lower half turns it into a contemporary photo cut-out collage on a pale tinted ground. It distils the subject through precise cutting that preserves its real photographic texture, exaggerates its expression and gesture, and grafts on one incongruous prop for humour. The cut-out sits on a hard-edged flat colour field with one rough dry-brush stroke tracing outward behind its contour so the subject lifts off like a sticker; hues follow the photograph, locking a bright, softly saturated ground paired with lettering in one highly saturated colour for a playful, energetic feel. Built on a central axis of symmetry with the subject centred, clear of all four edges, and empty areas left unadorned, the layout runs one heavy title across the bottom overlapping the subject's lower edge and places two small lines of the subject's inner voice in the top-left corner to counterweight the outline diagonally; the lettering is heavy, rounded, solid and single-coloured like a magazine masthead, and the title names a concrete object or action from the photo rather than reflective musings.",
+    "traits": [
+      "Real-texture photo cut-out",
+      "Exaggerated pose and incongruous prop",
+      "Rough dry-brush offset outline",
+      "Pale, softly tinted flat ground",
+      "Heavy rounded solid masthead title"
+    ],
+    "good": [
+      "Expressive people or animals mid-action: someone laughing with flowers, dancing in headphones, a yawning cat, a snacking hamster",
+      "Single objects, treats or vehicles with a clear outline: an ice-cream cone, a compact car, rubber boots, a milkshake",
+      "Everyday photos with busy backgrounds where one subject stands out, since the backdrop is replaced by a clean pale field"
+    ],
+    "poor": [
+      "Sweeping landscapes, packed street scenes or large group shots with no single subject to cut out",
+      "Formal, solemn or quiet photos where exaggerated gestures and a humorous grafted prop would clash with the mood",
+      "Requests to keep the original background, fill empty space with decorative doodles, write reflective mottoes, or redraw the subject as an illustration"
+    ]
+  },
+  "ja": {
+    "name": "ずらし描線の写真切り抜き",
+    "tagline": "主役を写真のまま切り抜き、誇張した仕草と意外な小道具を乾いたずらし線で浅い地に浮かべます。",
+    "look": "上半分は元の写真のリアルな風合いをそのまま残し、下半分は淡く色づいた地の上に現代的な写真切り抜きコラージュとして組み替えます。写真から主役を抜き出し、精密な切り抜きで実写の質感を保ったまま表情や動きを誇張し、ユーモアを生む異質な小道具をひとつ掛け合わせます。硬い輪郭の平塗りの地に実写の切り抜きを貼り、背後に粗いかすれ筆の描線を輪郭から少し外側へずらして引くことでステッカーのように浮かせ、写真に合わせて色相を変えつつ、明るく穏やかな彩度の地と高彩度の一色で置いた文字によって、お茶目で元気な印象を伝えます。左右対称の中軸で主役を中央に据えて四辺に付けず余白には飾りを足さない構図とし、下端には主役の下縁に重なる太い見出し、左上には反対側の描線と対角に釣り合う小さな二行の心の声を、雑誌の題字のような太く丸い単色ベタの文字で置き、見出しには感想ではなく写真の中の具体的な物や動きを採ります。",
+    "traits": [
+      "実写の質感を残す切り抜き",
+      "誇張した表情と意外な小道具",
+      "かすれ筆のずらし描線",
+      "明るく淡い平塗りの地",
+      "太く丸い雑誌題字風の見出し"
+    ],
+    "good": [
+      "表情や動きが豊かな人や動物：花を抱えて笑う人、ヘッドホンで踊る人、あくびをする猫、おやつをかじるハムスター",
+      "輪郭と色がはっきりした単体の物や乗り物：アイスクリーム、小型車、長靴、ミルクシェイク",
+      "背景が散らかっていても主役が際立つ日常写真（背景を外してすっきりした淡い地に置き換えます）"
+    ],
+    "poor": [
+      "ひとつに絞れる主役がない広い風景、大勢の集合写真、要素が密集した通り",
+      "厳粛さや静けさを保ちたい写真（表情の誇張や意外な小道具の合成が雰囲気に合いません）",
+      "元の背景を残したい、余白に装飾や落書きを足したい、感想や格言を見出しにしたい、主役をイラストに描き変えたい場合"
+    ]
+  },
+  "ko": {
+    "name": "어긋난 윤곽선 사진 오리기",
+    "tagline": "사진 속 주체를 그대로 오려 표정과 동작을 과장하고, 엉뚱한 소품과 거친 어긋난 선으로 옅은 바탕 위에 띄웁니다.",
+    "look": "위쪽은 원래 사진의 실제 촬영 느낌을 그대로 두고, 아래쪽은 옅게 색을 띤 바탕 위에 현대적인 사진 오려 붙이기 콜라주로 꾸밉니다. 사진에서 주체를 골라 정교한 오리기로 실제 사진의 질감을 살린 채 표정과 동작을 과장하고, 웃음을 자아내는 이질적인 소품 하나를 덧붙입니다. 경계가 또렷한 단색 바탕에 실제 사진 오림을 올리고, 뒤쪽으로 거친 마른 붓 자국이 윤곽선을 따라 살짝 바깥으로 번지게 둘러 주체가 스티커처럼 떠올라 보이게 하며, 색조는 사진에 따라 달라지되 밝고 부드러운 채도의 바탕에 선명한 고채도 한 색의 글자를 더해 발랄하고 경쾌한 기운을 전합니다. 가운데 축을 기준으로 주체를 중앙에 두어 네 가장자리에 닿지 않게 하고 빈 바탕에는 어떤 장식도 넣지 않으며, 아래쪽에는 주체 하단을 가로질러 겹치는 굵은 제목을, 왼쪽 위에는 반대쪽 윤곽선과 대각선으로 균형을 맞추는 주체의 속마음 두 줄을 잡지 제호 같은 굵고 둥근 단색 속채움 글자로 얹되, 제목에는 감상이 아니라 사진 속 구체적인 사물이나 동작만 담습니다.",
+    "traits": [
+      "실제 질감을 살린 사진 오리기",
+      "과장된 표정과 이질적인 소품",
+      "거친 마른 붓 어긋난 윤곽선",
+      "밝고 옅은 단색 바탕",
+      "잡지 제호 같은 굵고 둥근 제목"
+    ],
+    "good": [
+      "표정이나 움직임이 살아 있는 사람이나 동물: 꽃을 안고 웃는 사람, 헤드폰을 쓰고 춤추는 사람, 하품하는 고양이, 간식을 먹는 햄스터",
+      "윤곽과 색감이 뚜렷한 단일 사물이나 탈것: 아이스크림 콘, 소형차, 장화, 밀크셰이크",
+      "배경이 복잡해도 주체가 분명한 일상 사진(배경을 떼어내고 깔끔한 옅은 바탕에 올립니다)"
+    ],
+    "poor": [
+      "하나로 오려 낼 주체가 없는 넓은 풍경, 많은 인원의 단체 사진, 요소가 빽빽한 거리",
+      "진중하거나 차분한 분위기가 필요한 사진(과장된 표정과 익살스러운 소품 합성이 어울리지 않습니다)",
+      "원래 배경을 그대로 두고 싶거나, 빈 바탕에 장식과 낙서를 더하거나, 감상적인 문구를 제목으로 쓰거나, 주체를 일러스트로 다시 그리고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "قصاصة صورة بحدّ مزاح",
+    "tagline": "يقصّ عنصر صورتك بملمسه الحقيقي ويبالغ في حركته مع قطعة طريفة، ويرفعه بخط فرشاة جافّة مزاح فوق أرضية فاتحة.",
+    "look": "يُبقي النصف العلوي الصورة على طابعها الفوتوغرافي الحقيقي، بينما يحوّل النصف السفلي العمل إلى كولاج قصّ ولصق معاصر فوق أرضية ملونة فاتحة. يُستخلص العنصر الرئيس بقصّ فوتوغرافي دقيق يحفظ ملمسه الواقعي، ثم يُبالَغ في تعابيره وحركته وتُدمج معه قطعة غريبة عنه لإثارة روح الدعابة. تُلصق الصورة المقصوصة فوق حقل لوني مسطّح حادّ الحواف، وخلفها تمرّ ضربة فرشاة خشنة جافّة تتبع المحيط نحو الخارج قليلاً فتجعل العنصر يطفو كالملصق؛ وتتبدّل الدرجات اللونية بحسب الصورة مع الحفاظ على أرضية عالية الإضاءة هادئة التشبّع، تقابلها كتابة بلون واحد عالي التشبّع يبثّ إحساساً مرحاً مفعماً بالحيوية. يقوم التكوين على محور تماثل وسطي يضع العنصر في المنتصف بعيداً عن الحوافّ الأربع ومن دون إضافة أي زخارف إلى المساحات الفارغة، بينما يمتدّ في الأسفل عنوان عريض يقطع الحافة السفلية للعنصر، ويظهر في الزاوية العلوية اليسرى سطران صغيران ينقلان حديث العنصر الداخلي ليوازنا خطّ المحيط في الجهة المقابلة قطرياً؛ وتُكتب الحروف بخط سميك مستدير مصمت أحادي اللون كعنوان غلاف مجلّة، ويسمّي العنوان شيئاً محدداً أو فعلاً من الصورة لا خواطر تأمّلية.",
+    "traits": [
+      "قصّ فوتوغرافي بملمس واقعي",
+      "تعابير مبالغ فيها وقطعة غريبة",
+      "حدّ مزاح بفرشاة جافّة خشنة",
+      "أرضية مسطّحة فاتحة وهادئة",
+      "عنوان سميك مستدير كغلاف مجلّة"
+    ],
+    "good": [
+      "أشخاص أو حيوانات بتعابير وحركة واضحة: شخص يضحك حاملاً باقة زهور، أو يرقص بسماعات، أو قطة تتثاءب، أو هامستر يقضم وجبة خفيفة",
+      "أغراض مفردة أو أطعمة أو مركبات بمحيط واضح: مخروط مثلجات، سيارة صغيرة، حذاء مطر، كوب ميلك شيك",
+      "صور يومية بخلفيات مزدحمة يبرز فيها عنصر واحد، إذ تُزال الخلفية وتُستبدل بأرضية فاتحة نظيفة"
+    ],
+    "poor": [
+      "مناظر طبيعية واسعة أو شوارع مكتظة أو صور جماعية كبيرة لا تضمّ عنصراً واحداً واضحاً للقصّ",
+      "صور رسمية أو جادّة أو هادئة تتعارض أجواؤها مع المبالغة في التعابير وإضافة قطعة طريفة",
+      "طلبات الإبقاء على الخلفية الأصلية، أو ملء الفراغ بزخارف ورسوم جانبية، أو كتابة عبارات تأمّلية، أو إعادة رسم العنصر كرسم توضيحي"
+    ]
+  }
+}
